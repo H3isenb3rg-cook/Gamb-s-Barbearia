@@ -1,0 +1,12 @@
+GAMB'S BARBEARIA — SITE COM LOCALIZAÇÃO
+
+1. Extraia o arquivo ZIP.
+2. Abra a pasta gambs_site_vintage_ajustado.
+3. Abra index.html no navegador.
+
+Localização adicionada:
+Rua Embaré, 39 — Mirandópolis, São Paulo - SP, Brasil.
+Inclui mapa incorporado do Google Maps e botão para abrir a rota.
+WhatsApp: +55 11 99497-2149.
+
+Atualização: mapa colorido (sem filtro preto e branco) e mascote do encerramento com fundo circular claro e contorno dourado para não desaparecer.
