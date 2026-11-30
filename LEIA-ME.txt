@@ -1,6 +1,0 @@
-GAMB'S BARBEARIA — AJUSTE VISUAL
-
-- A seção/foto do personagem de terno foi removida.
-- A seção final agora tem fundo claro para o gambá preto e branco aparecer corretamente.
-- Logo, demais personagens, galeria e contato foram preservados.
-- Abra index.html no navegador.
